@@ -1,95 +1,72 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./static/droidrun-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./static/droidrun.png">
-  <img src="./static/droidrun.png"  width="full">
-</picture>
+# DroidRun Enhanced
 
-[![GitHub stars](https://img.shields.io/github/stars/droidrun/droidrun?style=social)](https://github.com/droidrun/droidrun/stargazers)
-[![Discord](https://img.shields.io/discord/1360219330318696488?color=7289DA&label=Discord&logo=discord&logoColor=white)](https://discord.gg/ZZbKEZZkwK)
-[![Documentation](https://img.shields.io/badge/Documentation-📕-blue)](https://docs.droidrun.ai)
-[![Benchmark](https://img.shields.io/badge/Benchmark-🏅-teal)](https://droidrun.ai/benchmark)
-[![Twitter Follow](https://img.shields.io/twitter/follow/droid_run?style=social)](https://x.com/droid_run)
+**An improved version of DroidRun with enhanced functionality and performance optimizations**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=983810&theme=dark&period=daily&t=1753948032207">
-  <source media="(prefers-color-scheme: light)" srcset="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=983810&theme=neutral&period=daily&t=1753948125523">
-  <a href="https://www.producthunt.com/products/droidrun-framework-for-mobile-agent?embed=true&utm_source=badge-top-post-badge&utm_medium=badge&utm_source=badge-droidrun" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=983810&theme=neutral&period=daily&t=1753948125523" alt="Droidrun - Give&#0032;AI&#0032;native&#0032;control&#0032;of&#0032;physical&#0032;&#0038;&#0032;virtual&#0032;phones&#0046; | Product Hunt" style="width: 200px; height: 54px;" width="200" height="54" /></a>
-</picture>
+## About This Project
 
+This is a fork of the original [DroidRun](https://github.com/droidrun/droidrun) project, enhanced with additional features and improvements. DroidRun is a powerful Android automation framework that enables AI agents to interact with Android devices.
 
+### Our Improvements
 
-DroidRun is a powerful framework for controlling Android and iOS devices through LLM agents. It allows you to automate device interactions using natural language commands. [Checkout our benchmark results](https://droidrun.ai/benchmark)
+🚀 **Planned Enhancements:**
+- [List your planned improvements here]
+- Enhanced performance optimization
+- Additional Android control features
+- Improved error handling and logging
+- [Add specific features you're working on]
 
-## Why Droidrun?
+### Team
 
-- 🤖 Control Android and iOS devices with natural language commands
-- 🔀 Supports multiple LLM providers (OpenAI, Anthropic, Gemini, Ollama, DeepSeek)
-- 🧠 Planning capabilities for complex multi-step tasks
-- 💻 Easy to use CLI with enhanced debugging features
-- 🐍 Extendable Python API for custom automations
-- 📸 Screenshot analysis for visual understanding of the device
-- 🫆 Execution tracing with Arize Phoenix
+This project is being developed by:
+- [Your Name] - [@jihoyoo99](https://github.com/jihoyoo99)
+- [Friend 1 Name] - [@friend1username](https://github.com/friend1username)
+- [Friend 2 Name] - [@friend2username](https://github.com/friend2username)
 
-## 📦 Installation
+## Original Project
+
+This work builds upon the excellent foundation provided by the original DroidRun project. Please check out the [original repository](https://github.com/droidrun/droidrun) for the base implementation and documentation.
+
+### Key Features from Original DroidRun
+
+- AI-powered Android device automation
+- Support for multiple language models (GPT, Claude, Gemini, etc.)
+- Visual and text-based Android control
+- Real-time device interaction
+- Cross-platform compatibility
+
+## Installation
+
+[Keep the original installation instructions or modify as needed]
 
 ```bash
-pip install droidrun
+pip install -e .
 ```
 
-## 🚀 Quickstart
-Read on how to get droidrun up and running within seconds in [our docs](https://docs.droidrun.ai/v3/quickstart)!   
+## Usage
 
-[![Quickstart Video](https://img.youtube.com/vi/4WT7FXJah2I/0.jpg)](https://www.youtube.com/watch?v=4WT7FXJah2I)
+[Include original usage examples, plus any new features you've added]
 
-## 🎬 Demo Videos
+## What's New
 
-1. **Accommodation booking**: Let Droidrun search for an apartment for you
+### Version [Your Version]
+- [List specific improvements you've made]
+- [New features added]
+- [Performance improvements]
+- [Bug fixes]
 
-   [![Droidrun Accommodation Booking Demo](https://img.youtube.com/vi/VUpCyq1PSXw/0.jpg)](https://youtu.be/VUpCyq1PSXw)
+## Contributing
 
-<br>
+We welcome contributions! Please feel free to submit pull requests or open issues.
 
-2. **Trend Hunter**: Let Droidrun hunt down trending posts
+## License
 
-   [![Droidrun Trend Hunter Demo](https://img.youtube.com/vi/7V8S2f8PnkQ/0.jpg)](https://youtu.be/7V8S2f8PnkQ)
+This project maintains the same license as the original DroidRun project. See [LICENSE](LICENSE) for details.
 
-<br>
+## Acknowledgments
 
-3. **Streak Saver**: Let Droidrun save your streak on your favorite language learning app
+- Original DroidRun team for creating the foundation
+- [Any other acknowledgments]
 
-   [![Droidrun Streak Saver Demo](https://img.youtube.com/vi/B5q2B467HKw/0.jpg)](https://youtu.be/B5q2B467HKw)
+---
 
-
-## 💡 Example Use Cases
-
-- Automated UI testing of mobile applications
-- Creating guided workflows for non-technical users
-- Automating repetitive tasks on mobile devices
-- Remote assistance for less technical users
-- Exploring mobile UI with natural language commands
-
-## 👥 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details. 
-
-## Security Checks
-
-To ensure the security of the codebase, we have integrated security checks using `bandit` and `safety`. These tools help identify potential security issues in the code and dependencies.
-
-### Running Security Checks
-
-Before submitting any code, please run the following security checks:
-
-1. **Bandit**: A tool to find common security issues in Python code.
-   ```bash
-   bandit -r droidrun
-   ```
-
-2. **Safety**: A tool to check your installed dependencies for known security vulnerabilities.
-   ```bash
-   safety scan
-   ```
+**Note:** This is an independent enhancement project. For the official DroidRun project, please visit the [original repository](https://github.com/droidrun/droidrun).
